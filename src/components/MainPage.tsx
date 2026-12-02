@@ -27,10 +27,12 @@ function MainPage() {
     return (
         <>
             <div className = "page-header">
-                <h1 className='wavey-translate-y'>{t("main-page-header.message1")} <span>Nox</span> {t("main-page-header.message2")}</h1>
-                <h2>{t("main-page-header.message3")}</h2>
+                <h1 className='wavey-translate-y'>{t("main-page-header.message1")}<span>Gabriel</span>{t("main-page-header.message2")}</h1>
             </div>
             <GamePreviewGrid games={gameSelection}/>
+            <div className = "page-header">
+                <h2>{t("main-page-header.message3")}</h2>
+            </div>
             <div className = "call-to-action">
                 <h1>
                     {t("call-to-action.message1")}

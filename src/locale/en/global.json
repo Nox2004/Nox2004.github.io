@@ -6,9 +6,9 @@
         "about" : "ABOUT"
     },
     "main-page-header" : {
-        "message1" : "Hi i'm",
-        "message2" : "Game Designer and Programmer",
-        "message3" : "welcome to my little slice of the internet. I have been studying and developing games since I was a child. Below you will find some of my projects."
+        "message1" : "Hi i'm ",
+        "message2" : ", Game Designer and Programmer",
+        "message3" : "Welcome to my really cool web portfolio! I have been studying and developing games since I was a child. Above you will find some of my recent projects."
     },
     "call-to-action" : {
         "message1" : "Need a Game Designer?",
@@ -34,7 +34,7 @@
         },
         "mecha-os" : {
             "title" : "Mecha O.S.",
-            "description" : "Mecha O.S. is a assymetrical 2 player coop mech shooter game. Play as a duoo of pilot and engineer and deal with different responsabilities in order to survive hordes of hostile aliens. This game is under development by a team of 6 VFS students as a final project, where I am a gameplay designer and programmer, build master and audio implementer.",
+            "description" : "Mecha O.S. is a assymetrical 2 player coop mech shooter game. Play as a duo of pilot and engineer and deal with different responsabilities in order to survive hordes of hostile aliens. This game is under development by a team of 6 VFS students as a final project, where I am a gameplay designer and programmer, build master and audio implementer.",
             "short-description" : "Mech Shooter with a twist",
             "date" : "December 2026"
         },
@@ -282,7 +282,7 @@
         "message2" : "This is the section of the site where I feel free to talk a little about myself.",
         "about-me" :
         {
-            "pre-age" : "Hello! I'm Gabriel Bianchi, a ",
+            "pre-age" : "Hello! I'm Gabriel Bianchi but depending on where you come from you may know me as Nox! I'm a ",
             "post-age" : " years old brazilian dev. I have been a player much time before I became a game developer. My first contact with video games was playing New Super Mario Bros Wii with my father in 2010, the game that not only made me fall in love with the medium, but was also the first platformer I ever played (a genre that I love to this day). Skipping to 2016, I had my first contact with game development, when I started to learn how to use Scratch to make some simple stuff. From there on, I started to learn more and more about game development, and realized that this was what I wanted to do for the rest of my life."
         },        
         "fun-facts" : {
