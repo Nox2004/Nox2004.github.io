@@ -35,8 +35,8 @@
         "mecha-os" : {
             "title" : "Mecha O.S.",
             "description" : "Mecha O.S. é um jogo mech shooter, com coop assimetrico. Os jogadores assumem os papéis de piloto e engenheiro, lidando com responsabilidades distintas para sobreviver a hordas de alienígenas hostis. O jogo está sendo desenvolvido por uma equipe de seis estudantes da VFS como projeto final. Nele, atuo como designer e programador de gameplay, responsável pela compilação (build master) e implementador de áudio.",
-            "short-description" : "Mini-description",
-            "date" : "In Development"
+            "short-description" : "Shooter Mecha com um toque especial",
+            "date" : "Dezembro 2026"
         },
         "the-dust-o-mancer" : {
             "title" : "The Dust-o-Mancer",

@@ -4,8 +4,8 @@
             "title" : "games.mecha-os.title",
             "description" : "games.mecha-os.description",
             "short-description" : "games.mecha-os.short-description",
-            "media" : ["assets/images/game_media/MechaOS/Video_01.mp4","assets/images/game_media/MechaOS/Screenshot_01.png","assets/images/game_media/MechaOS/Screenshot_02.png","assets/images/game_media/MechaOS/Screenshot_03.png","assets/images/game_media/MechaOS/Screenshot_04.png"],
-            "url" : "",
+            "media" : ["assets/images/game_media/MechaOS/Video_01.gif","assets/images/game_media/MechaOS/Screenshot_01.png","assets/images/game_media/MechaOS/Screenshot_02.png","assets/images/game_media/MechaOS/Screenshot_03.png","assets/images/game_media/MechaOS/Screenshot_04.png"],
+            "url" : "https://drive.google.com/drive/folders/1_MT3XRuzBkstvZfBGiXWKUNxTTY7wIcV",
             "date" : "games.mecha-os.date",
             "tags" : ["game-tags.unity", "game-tags.pc", "game-tags.vfs", "game-tags.3d", "game-tags.multiplayer", "game-tags.game-design", "game-tags.gameplay-engeneering", "game-tags.fmod", "game-tags.ui"]
         },
